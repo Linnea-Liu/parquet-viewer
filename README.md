@@ -24,6 +24,17 @@ python main.py D:\data\xxx.parquet  # 直接打开文件
 python main.py D:\data              # 以该目录作为文件浏览根目录
 ```
 
+## 打包为本地应用（Windows）
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1 -Shortcut -Associate
+```
+
+- 产物位置：`dist\ParquetViewer\ParquetViewer.exe`（可整个 `dist\ParquetViewer` 目录复制到任意位置直接运行，无需安装 Python）
+- `-Shortcut`：在桌面创建快捷方式「Parquet Viewer」
+- `-Associate`：为 `.parquet` / `.parq` / `.pq` 注册右键「打开方式」（仅当前用户，无需管理员权限）
+
+
 ## 示例数据与测试
 
 ```powershell
