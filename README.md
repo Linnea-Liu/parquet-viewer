@@ -53,3 +53,8 @@ python -m unittest discover -s tests -v
 | `parquet_viewer/main_window.py` | 主窗口与各功能页 |
 | `tools/make_sample.py` | 示例数据生成 |
 | `tests/test_viewer.py` | 读取逻辑测试 + 界面冒烟测试（offscreen） |
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
+
