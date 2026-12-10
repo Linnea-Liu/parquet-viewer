@@ -11,7 +11,7 @@ if (-not (Test-Path $py)) {
     Write-Host "Creating build venv .venv-build ..."
     python -m venv .venv-build
     & $py -m pip install --upgrade pip
-    & $py -m pip install PySide6-Essentials pyarrow pandas matplotlib pyinstaller
+    & $py -m pip install "PySide6-Essentials==6.9.2" "shiboken6==6.9.2" pyarrow pandas matplotlib pyinstaller
 }
 
 & $py tools\make_icon.py
