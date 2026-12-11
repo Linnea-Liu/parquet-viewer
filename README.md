@@ -5,13 +5,19 @@ A desktop application for browsing, inspecting, and visualizing local `.parquet`
 ## Features
 
 - **File Browser**: Left-hand directory tree filtered to Parquet files—click to open, or drag and drop files and folders directly into the window.
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/home_page.png)
 - **Data Table**: Virtualized Qt table model that renders only visible cells for smooth scrolling over millions of rows; click column headers to sort; double-click any cell to inspect its full contents (nested/list values are formatted as JSON); `Ctrl+C` copies the selection as tab-separated text ready for Excel.
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/browser.png)
 - **Filtering**: Supports full-text search across all columns as well as pandas query expressions (e.g. `age > 30 and city == 'Beijing'`).
 - **Column Visibility**: Show/hide columns with checkboxes and filter the column list by name.
 - **Schema**: Inspect both Arrow fields (types, nullability, field metadata) and Parquet physical leaf columns (physical/logical types, encodings, compression codecs, compressed/uncompressed sizes).
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/structure.png)
 - **Metadata**: View file summary, per-row-group row counts, sizes, compression ratios, and key-value metadata.
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/metadata.png)
 - **Statistics**: Compute per-column null counts, null rates, unique counts, min/max, mean, standard deviation, median, and most frequent values.
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/statisti.png)
 - **Charts**: Plot histograms, value-count bar charts, line charts, scatter plots, and box plots with interactive pan/zoom/save controls and automatic downsampling for large datasets.
+   ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/graph.png)
 - **Export**: Export the current view (filtered, sorted, visible columns only) to CSV (UTF-8 with BOM for Excel) or Parquet.
 - **Large Files**: Configurable max row limit in the toolbar (default 1,000,000; `0` loads all rows) using streaming batch reads on a background thread so the UI stays responsive.
 
