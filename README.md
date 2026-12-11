@@ -15,7 +15,7 @@ A desktop application for browsing, inspecting, and visualizing local `.parquet`
 - **Metadata**: View file summary, per-row-group row counts, sizes, compression ratios, and key-value metadata.
  ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/metadata.png)
 - **Statistics**: Compute per-column null counts, null rates, unique counts, min/max, mean, standard deviation, median, and most frequent values.
- ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/statisti.png)
+ ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/statistic.png)
 - **Charts**: Plot histograms, value-count bar charts, line charts, scatter plots, and box plots with interactive pan/zoom/save controls and automatic downsampling for large datasets.
    ![image](https://github.com/Linnea-Liu/parquet-viewer/blob/main/png/graph.png)
 - **Export**: Export the current view (filtered, sorted, visible columns only) to CSV (UTF-8 with BOM for Excel) or Parquet.
